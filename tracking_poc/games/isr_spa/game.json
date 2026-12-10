@@ -1,0 +1,38 @@
+{
+  "name": "ISR vs SPA 8-3",
+  "video": "../tracking_poc/games/isr_spa/video.mp4",
+  "events": "../tracking_poc/games/isr_spa/throws.csv",
+  "gallery_dir": "../tracking_poc/games/isr_spa/gallery",
+  "court_file": "../tracking_poc/games/isr_spa/court.json",
+  "labels": "../tracking_poc/games/isr_spa/labels.csv",
+  "predictions": "../tracking_poc/games/isr_spa/production_predictions.json",
+  "pose_model": "yolov8m-pose.pt",
+  "thrower_model": "../Model Weights/best.pt",
+  "half2_start": null,
+  "roster": {
+    "1": {
+      "name": "ISR-A",
+      "team": "ISR"
+    },
+    "2": {
+      "name": "ISR-B",
+      "team": "ISR"
+    },
+    "3": {
+      "name": "ISR-C",
+      "team": "ISR"
+    },
+    "4": {
+      "name": "SPA-A",
+      "team": "SPA"
+    },
+    "5": {
+      "name": "SPA-B",
+      "team": "SPA"
+    },
+    "6": {
+      "name": "SPA-C",
+      "team": "SPA"
+    }
+  }
+}

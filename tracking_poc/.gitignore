@@ -1,0 +1,11 @@
+# Large or regenerable: videos, detection caches, rendered videos, logs
+*.mp4
+*.mov
+*.mkv
+*.avi
+cache/
+*.pkl
+*.log
+__pycache__/
+# scratch runs
+out/poc_predictions_smoke*.json

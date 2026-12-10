@@ -1,0 +1,23 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "points": [
+    [
+      287.0,
+      559.0
+    ],
+    [
+      1339.0,
+      555.0
+    ],
+    [
+      1791.0,
+      934.0
+    ],
+    [
+      142.0,
+      948.0
+    ]
+  ],
+  "note": "clicked court corners, ordered top-left, top-right, bottom-right, bottom-left"
+}
