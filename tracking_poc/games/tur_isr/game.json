@@ -1,0 +1,38 @@
+{
+  "name": "TUR vs ISR 5-4",
+  "video": "../tracking_poc/games/tur_isr/video.mov",
+  "events": "../tracking_poc/games/tur_isr/throws.csv",
+  "gallery_dir": "../tracking_poc/games/tur_isr/gallery",
+  "court_file": "../tracking_poc/games/tur_isr/court.json",
+  "labels": "../tracking_poc/games/tur_isr/labels.csv",
+  "predictions": "../tracking_poc/games/tur_isr/production_predictions.json",
+  "pose_model": "yolov8m-pose.pt",
+  "thrower_model": "../Model Weights/best.pt",
+  "half2_start": "28:00",
+  "roster": {
+    "1": {
+      "name": "ISR-A",
+      "team": "ISR"
+    },
+    "2": {
+      "name": "ISR-B",
+      "team": "ISR"
+    },
+    "3": {
+      "name": "ISR-C",
+      "team": "ISR"
+    },
+    "4": {
+      "name": "TUR-A",
+      "team": "TUR"
+    },
+    "5": {
+      "name": "TUR-B",
+      "team": "TUR"
+    },
+    "6": {
+      "name": "TUR-C",
+      "team": "TUR"
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "player_config": {
+    "1": {
+      "name": "ISR-A",
+      "team": "ISR"
+    },
+    "2": {
+      "name": "ISR-B",
+      "team": "ISR"
+    },
+    "3": {
+      "name": "ISR-C",
+      "team": "ISR"
+    },
+    "4": {
+      "name": "TUR-A",
+      "team": "TUR"
+    },
+    "5": {
+      "name": "TUR-B",
+      "team": "TUR"
+    },
+    "6": {
+      "name": "TUR-C",
+      "team": "TUR"
+    }
+  },
+  "crops_by_half": {
+    "1": {
+      "1": [
+        "player_1_h1_0.jpg",
+        "player_1_h1_1.jpg",
+        "player_1_h1_2.jpg",
+        "player_1_h1_3.jpg",
+        "player_1_h1_4.jpg"
+      ],
+      "2": [
+        "player_2_h1_0.jpg",
+        "player_2_h1_1.jpg",
+        "player_2_h1_2.jpg",
+        "player_2_h1_3.jpg",
+        "player_2_h1_4.jpg"
+      ],
+      "3": [
+        "player_3_h1_0.jpg",
+        "player_3_h1_1.jpg",
+        "player_3_h1_2.jpg",
+        "player_3_h1_3.jpg",
+        "player_3_h1_4.jpg"
+      ],
+      "4": [
+        "player_4_h1_0.jpg",
+        "player_4_h1_1.jpg",
+        "player_4_h1_2.jpg",
+        "player_4_h1_3.jpg",
+        "player_4_h1_4.jpg"
+      ],
+      "5": [
+        "player_5_h1_0.jpg",
+        "player_5_h1_1.jpg",
+        "player_5_h1_2.jpg",
+        "player_5_h1_3.jpg",
+        "player_5_h1_4.jpg"
+      ],
+      "6": [
+        "player_6_h1_0.jpg",
+        "player_6_h1_1.jpg",
+        "player_6_h1_2.jpg",
+        "player_6_h1_3.jpg",
+        "player_6_h1_4.jpg"
+      ]
+    },
+    "2": {
+      "1": [
+        "player_1_h2_0.jpg",
+        "player_1_h2_1.jpg",
+        "player_1_h2_2.jpg",
+        "player_1_h2_3.jpg",
+        "player_1_h2_4.jpg"
+      ],
+      "2": [
+        "player_2_h2_0.jpg",
+        "player_2_h2_1.jpg",
+        "player_2_h2_2.jpg",
+        "player_2_h2_3.jpg",
+        "player_2_h2_4.jpg"
+      ],
+      "3": [
+        "player_3_h2_0.jpg",
+        "player_3_h2_1.jpg",
+        "player_3_h2_2.jpg",
+        "player_3_h2_3.jpg",
+        "player_3_h2_4.jpg"
+      ],
+      "4": [
+        "player_4_h2_0.jpg",
+        "player_4_h2_1.jpg",
+        "player_4_h2_2.jpg",
+        "player_4_h2_3.jpg",
+        "player_4_h2_4.jpg"
+      ],
+      "5": [
+        "player_5_h2_0.jpg",
+        "player_5_h2_1.jpg",
+        "player_5_h2_2.jpg",
+        "player_5_h2_3.jpg",
+        "player_5_h2_4.jpg"
+      ],
+      "6": [
+        "player_6_h2_0.jpg",
+        "player_6_h2_1.jpg",
+        "player_6_h2_2.jpg",
+        "player_6_h2_3.jpg",
+        "player_6_h2_4.jpg"
+      ]
+    }
+  },
+  "crops": {
+    "1": [
+      "player_1_h1_0.jpg",
+      "player_1_h1_1.jpg",
+      "player_1_h1_2.jpg",
+      "player_1_h1_3.jpg",
+      "player_1_h1_4.jpg",
+      "player_1_h2_0.jpg",
+      "player_1_h2_1.jpg",
+      "player_1_h2_2.jpg",
+      "player_1_h2_3.jpg",
+      "player_1_h2_4.jpg"
+    ],
+    "2": [
+      "player_2_h1_0.jpg",
+      "player_2_h1_1.jpg",
+      "player_2_h1_2.jpg",
+      "player_2_h1_3.jpg",
+      "player_2_h1_4.jpg",
+      "player_2_h2_0.jpg",
+      "player_2_h2_1.jpg",
+      "player_2_h2_2.jpg",
+      "player_2_h2_3.jpg",
+      "player_2_h2_4.jpg"
+    ],
+    "3": [
+      "player_3_h1_0.jpg",
+      "player_3_h1_1.jpg",
+      "player_3_h1_2.jpg",
+      "player_3_h1_3.jpg",
+      "player_3_h1_4.jpg",
+      "player_3_h2_0.jpg",
+      "player_3_h2_1.jpg",
+      "player_3_h2_2.jpg",
+      "player_3_h2_3.jpg",
+      "player_3_h2_4.jpg"
+    ],
+    "4": [
+      "player_4_h1_0.jpg",
+      "player_4_h1_1.jpg",
+      "player_4_h1_2.jpg",
+      "player_4_h1_3.jpg",
+      "player_4_h1_4.jpg",
+      "player_4_h2_0.jpg",
+      "player_4_h2_1.jpg",
+      "player_4_h2_2.jpg",
+      "player_4_h2_3.jpg",
+      "player_4_h2_4.jpg"
+    ],
+    "5": [
+      "player_5_h1_0.jpg",
+      "player_5_h1_1.jpg",
+      "player_5_h1_2.jpg",
+      "player_5_h1_3.jpg",
+      "player_5_h1_4.jpg",
+      "player_5_h2_0.jpg",
+      "player_5_h2_1.jpg",
+      "player_5_h2_2.jpg",
+      "player_5_h2_3.jpg",
+      "player_5_h2_4.jpg"
+    ],
+    "6": [
+      "player_6_h1_0.jpg",
+      "player_6_h1_1.jpg",
+      "player_6_h1_2.jpg",
+      "player_6_h1_3.jpg",
+      "player_6_h1_4.jpg",
+      "player_6_h2_0.jpg",
+      "player_6_h2_1.jpg",
+      "player_6_h2_2.jpg",
+      "player_6_h2_3.jpg",
+      "player_6_h2_4.jpg"
+    ]
+  },
+  "gallery_half": 1,
+  "note": "crops_by_half[half][player] are that player's reference images in that half; home_zones_by_half[half][player] is (x, y) as a fraction of the frame, at their feet.",
+  "frame_size": [
+    1920,
+    1080
+  ],
+  "home_zones_by_half": {
+    "1": {
+      "1": [
+        0.23697916666666666,
+        0.48333333333333334
+      ],
+      "2": [
+        0.4078125,
+        0.5037037037037037
+      ],
+      "3": [
+        0.5770833333333333,
+        0.4842592592592593
+      ],
+      "4": [
+        0.2109375,
+        0.7611111111111111
+      ],
+      "5": [
+        0.48515625,
+        0.75
+      ],
+      "6": [
+        0.7171875,
+        0.7416666666666667
+      ]
+    },
+    "2": {
+      "1": [
+        0.7203125,
+        0.7824074074074074
+      ],
+      "2": [
+        0.47734375,
+        0.7490740740740741
+      ],
+      "3": [
+        0.234375,
+        0.8074074074074075
+      ],
+      "4": [
+        0.590625,
+        0.48333333333333334
+      ],
+      "5": [
+        0.41432291666666665,
+        0.5018518518518519
+      ],
+      "6": [
+        0.23541666666666666,
+        0.5
+      ]
+    }
+  },
+  "home_zones": {
+    "1": [
+      0.23697916666666666,
+      0.48333333333333334
+    ],
+    "2": [
+      0.4078125,
+      0.5037037037037037
+    ],
+    "3": [
+      0.5770833333333333,
+      0.4842592592592593
+    ],
+    "4": [
+      0.2109375,
+      0.7611111111111111
+    ],
+    "5": [
+      0.48515625,
+      0.75
+    ],
+    "6": [
+      0.7171875,
+      0.7416666666666667
+    ]
+  }
+}

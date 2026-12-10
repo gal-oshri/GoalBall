@@ -1,0 +1,38 @@
+{
+  "name": "ISR vs CHN - 5 min sample clip, crowd noise removed",
+  "video": "../tracking_poc/games/chn_isr_sample_nocrowd/video.mp4",
+  "events": "../tracking_poc/games/chn_isr_sample_nocrowd/throws.csv",
+  "gallery_dir": "gallery_isr_chn",
+  "court_file": "court_isr_chn.json",
+  "labels": "../tracking_poc/games/chn_isr_sample_nocrowd/labels.csv",
+  "predictions": "../tracking_poc/games/chn_isr_sample_nocrowd/production_predictions.json",
+  "pose_model": "yolov8m-pose.pt",
+  "thrower_model": "../Model Weights/best.pt",
+  "half2_start": null,
+  "roster": {
+    "1": {
+      "name": "ISR-A",
+      "team": "ISR"
+    },
+    "2": {
+      "name": "ISR-B",
+      "team": "ISR"
+    },
+    "3": {
+      "name": "ISR-C",
+      "team": "ISR"
+    },
+    "4": {
+      "name": "CHN-A",
+      "team": "CHN"
+    },
+    "5": {
+      "name": "CHN-B",
+      "team": "CHN"
+    },
+    "6": {
+      "name": "CHN-C",
+      "team": "CHN"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ISR vs CAN 5-1",
+  "video": "../tracking_poc/games/isr_can/video.mov",
+  "events": "../tracking_poc/games/isr_can/throws.csv",
+  "gallery_dir": "../tracking_poc/games/isr_can/gallery",
+  "court_file": "../tracking_poc/games/isr_can/court.json",
+  "labels": "../tracking_poc/games/isr_can/labels.csv",
+  "predictions": "../tracking_poc/games/isr_can/production_predictions.json",
+  "pose_model": "yolov8m-pose.pt",
+  "thrower_model": "../Model Weights/best.pt",
+  "half2_start": "23:00",
+  "roster": {
+    "1": {
+      "name": "ISR-A",
+      "team": "ISR"
+    },
+    "2": {
+      "name": "ISR-B",
+      "team": "ISR"
+    },
+    "3": {
+      "name": "ISR-C",
+      "team": "ISR"
+    },
+    "4": {
+      "name": "CAN-A",
+      "team": "CAN"
+    },
+    "5": {
+      "name": "CAN-B",
+      "team": "CAN"
+    },
+    "6": {
+      "name": "CAN-C",
+      "team": "CAN"
+    }
+  }
+}
